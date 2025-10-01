@@ -1,0 +1,41 @@
+.title{
+    border-style: groove;
+    text-align: center;
+    background-color: rgba(182, 86, 86, 0.575);
+}
+nav{
+    border-style: groove;
+    border-color: rgb(105, 132, 204);
+    background-color: rgb(102, 81, 101);
+    text-align: center;
+}
+section{
+    border-style: groove;
+    float: left;
+    overflow: auto;
+    padding: 2px;
+    background-color: aqua;
+
+}
+.Intro{
+    border: 2px;
+    border-style: ridge;
+    background-color: coral;
+
+}
+article{
+    padding-top: 10px;
+}
+aside{
+    border-style: groove;
+    border-color: blueviolet;
+    overflow: auto;
+    background-color: rgb(155, 127, 86);
+}
+footer{
+    margin: auto;
+    text-align: justify;
+    border-style: dotted;
+    text-align: center;
+    background-color: rgb(74, 119, 158);
+}
